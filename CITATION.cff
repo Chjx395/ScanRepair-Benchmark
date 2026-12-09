@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: Please cite the ScanRepair paper when using this work.
+title: 'ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans'
+authors:
+- given-names: Jiaxing
+  family-names: Chen
+- given-names: Guanying
+  family-names: Chen
+- given-names: Zhiyong
+  family-names: Xu
+- given-names: Yijing
+  family-names: Chen
+- given-names: Lingteng
+  family-names: Qiu
+- given-names: Yuqi
+  family-names: Zhang
+- given-names: Chuan
+  family-names: Huang
+- given-names: Shuguang
+  family-names: Cui
+url: https://chjx395.github.io/ScanRepair/
+preferred-citation:
+  type: article
+  title: 'ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans'
+  authors:
+  - given-names: Jiaxing
+    family-names: Chen
+  - given-names: Guanying
+    family-names: Chen
+  - given-names: Zhiyong
+    family-names: Xu
+  - given-names: Yijing
+    family-names: Chen
+  - given-names: Lingteng
+    family-names: Qiu
+  - given-names: Yuqi
+    family-names: Zhang
+  - given-names: Chuan
+    family-names: Huang
+  - given-names: Shuguang
+    family-names: Cui
+  journal: arXiv
+  year: 2026
+  url: https://arxiv.org/abs/2612.10299
+  doi: 10.48550/arXiv.2612.10299
